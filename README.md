@@ -1,4 +1,7 @@
-# 🧭 Transparent Navbar Effect
+# 🧭 -opacity-navbar-effect
+/
+README.md
+
 
 This project demonstrates how to use CSS opacity and transparency to create modern, professional-looking navigation bars.
 
